@@ -1,10 +1,7 @@
 import { createRouter as createTanStackRouter } from "@tanstack/react-router";
-// import { setupRouterSsrQueryIntegration } from "@tanstack/react-router-ssr-query";
 
 import { routeTree } from "./routeTree.gen";
 import "./styles.css";
-
-// const queryClient = new QueryClient();
 
 export function createRouter() {
   const router = createTanStackRouter({
@@ -13,10 +10,6 @@ export function createRouter() {
     scrollRestoration: true,
     defaultSsr: false,
   });
-  // setupRouterSsrQueryIntegration({
-  //   router,
-  //   queryClient,
-  // });
 
   return router;
 }
